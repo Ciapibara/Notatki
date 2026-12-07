@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.obsidian/backups/
+
+.obsidian/plugins/
+.obsidian/themes/
+.obsidian/snippets/
+.obsidian/appearance.json
+
+/Matematyka/matura/
