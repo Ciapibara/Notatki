@@ -5,5 +5,4 @@ $$
 x \in (-a, a) \\\\
 |x| > a \iff x < -a \text{ lub } x > a \\ 
 x \in (-\infty, -a) \cup (a, +\infty)\\
-
 $$
