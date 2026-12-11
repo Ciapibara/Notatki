@@ -13,3 +13,5 @@ $$
 a^{\log_a x} = x \\\\
 \log_a x \implies x > 0 \\
 $$
+> [!warning] Podstawa logarytmu z przedziału (0, 1) przy nierównościach
+> Gdy podstawa logarytmu należy do (0, 1), przy opuszczaniu logarytmu **odwracasz znak nierówności** (funkcja logarytmiczna jest wtedy malejąca)

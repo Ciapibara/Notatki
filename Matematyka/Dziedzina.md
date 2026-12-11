@@ -1,18 +1,17 @@
-
-### Ułamki
+# Ułamki
 $$\frac{1}{x} \implies x \neq 0$$
-### [[Potęgi]]
+# [[Potęgi]]
 $$
 x^{-n} \implies x \neq 0 \\
 x^{\frac{1}{2}} \implies x \geq 0
 $$
-### Pierwiastki
+# Pierwiastki
 $$
 \sqrt{x} \implies x \geq 0 \\\\
 \sqrt[3]{x} \implies x \in \mathbb{R} \\\\
 \frac{1}{\sqrt{x}} \implies x > 0
 $$
-### [[Logarytmy]]
+# [[Logarytmy]]
 $$
 \log_a(b) \implies
 \begin{cases}
